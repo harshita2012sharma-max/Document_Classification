@@ -1,0 +1,15 @@
+# PDF Subject Classification Report
+# Generated   : 2026-06-04  07:14:34
+# Model       : TF-IDF (trigrams, 20k features) + Multinomial Naive Bayes
+# Total PDFs  : 7
+# Classified  : 7
+# Avg Conf    : 68.1%
+#
+filename,pages,predicted_subject,confidence_pct,confidence_label,2nd_subject,2nd_conf_pct,all_scores,extraction_status,extraction_detail,characters_found
+biology_genetics.pdf,3,Biology,68.2,Medium Confidence,Chemistry,12.0,"{""Biology"":68.2,""Chemistry"":12.0,""Computer Science"":4.5,""Economics"":4.1,""History"":2.5,""Mathematics"":1.5,""Physics"":7.2}",ok,"Extracted 4,023 characters from 3 page(s)",4023
+chemistry_organic.pdf,3,Chemistry,65.9,Medium Confidence,Biology,11.4,"{""Biology"":11.4,""Chemistry"":65.9,""Computer Science"":2.7,""Economics"":3.0,""History"":2.8,""Mathematics"":3.2,""Physics"":11.1}",ok,"Extracted 4,491 characters from 3 page(s)",4491
+cs_algorithms.pdf,2,Computer Science,62.2,Medium Confidence,Mathematics,10.7,"{""Biology"":4.6,""Chemistry"":4.6,""Computer Science"":62.2,""Economics"":4.8,""History"":4.0,""Mathematics"":10.7,""Physics"":9.3}",ok,"Extracted 3,213 characters from 2 page(s)",3213
+economics_macro (1).pdf,2,Economics,75.1,High Confidence,Physics,5.3,"{""Biology"":5.0,""Chemistry"":4.0,""Computer Science"":3.7,""Economics"":75.1,""History"":4.9,""Mathematics"":2.1,""Physics"":5.3}",ok,"Extracted 3,608 characters from 2 page(s)",3608
+history_modern_world.pdf,2,History,63.0,Medium Confidence,Computer Science,7.9,"{""Biology"":6.3,""Chemistry"":6.6,""Computer Science"":7.9,""Economics"":5.4,""History"":63.0,""Mathematics"":3.9,""Physics"":7.0}",ok,"Extracted 3,188 characters from 2 page(s)",3188
+mathematics_calculus.pdf,3,Mathematics,68.7,Medium Confidence,Computer Science,9.1,"{""Biology"":3.0,""Chemistry"":5.6,""Computer Science"":9.1,""Economics"":3.1,""History"":2.7,""Mathematics"":68.7,""Physics"":7.7}",ok,"Extracted 3,893 characters from 3 page(s)",3893
+physics_mechanics.pdf,3,Physics,73.9,High Confidence,Chemistry,10.3,"{""Biology"":3.0,""Chemistry"":10.3,""Computer Science"":3.0,""Economics"":3.0,""History"":2.8,""Mathematics"":3.9,""Physics"":73.9}",ok,"Extracted 4,126 characters from 3 page(s)",4126
